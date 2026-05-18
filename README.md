@@ -147,7 +147,7 @@ test_refactored.py::test_get_user_invalid PASSED
 - [x] Производительность соответствует требованиям
 
 ## Скриншот
-![Скриншот](lab16Gerda\report\screenshot-1.png)
+![Скриншот](report\screenshot-1.png)
 
 ## Выводы
 
